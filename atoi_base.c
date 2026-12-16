@@ -1,7 +1,6 @@
 #include <stddef.h>
 #include <stdio.h>
-
-size_t ft_strlen(const char *str);
+#include "libasm.h"
 
 int exist(char *str, char c) {
   if (c == ' ' || (c >= 9 && c <= 13) 
@@ -43,7 +42,7 @@ char *sign_proc(char *str, int *sign)
     return str;
 }
 
-int ft_atoi_base(char *str, char *base); //   int lbase = ft_strlen(base);
+//int ft_atoi_base(char *str, char *base); //   int lbase = ft_strlen(base);
 //   int result = 0;
 //   int dup;
 //   if (lbase < 2)

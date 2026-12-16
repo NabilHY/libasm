@@ -5,6 +5,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <ctype.h>
+#include "libasm.h"
 
 // void *ft_simd_memchr(const void *s, int c, size_t n)
 // {
