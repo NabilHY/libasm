@@ -1,18 +1,8 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include "libasm.h"
 
-typedef struct s_list
-{
-    void            *data;
-    struct s_list   *next;
-} t_list;
-
-/* Your NASM function */
-unsigned int ft_list_size(t_list *begin_list);
-void ft_list_push_front(t_list **begin_list, void *data);
-void ft_list_sort(t_list **begin_list, int (*cmp)());
-int ft_strcmp(const char *s1, const char *s2);
 
 // put it in a node
 // insert it in the front
@@ -35,10 +25,11 @@ void free_node(void *ptr)
     (void)ptr; /* data is a string literal — nothing to free */
 }
 
-void ft_list_remove_if(t_list **bl,
-                       void *data_ref,
-                       int (*cmp)(),
-                       void (*free_fct)(void *));
+// void ft_list_remove_if(t_list **bl,
+//                        void *data_ref,
+//                        int (*cmp)(),
+//                        void (*free_fct)(void *));
+
 // if (!bl)
 //     return;
 //
@@ -73,7 +64,7 @@ void ft_list_remove_if(t_list **bl,
 
 // (*cmp)(list_ptr->data, list_other_ptr->data);
 
-void ft_list_sort(t_list **begin_list, int (*cmp)());
+// void ft_list_sort(t_list **begin_list, int (*cmp)());
 //   if (!begin_list)
 //     return;
 //   if (!*begin_list)
